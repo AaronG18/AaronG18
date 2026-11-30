@@ -21,15 +21,15 @@
 
 <table>
 <tr>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/116-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="107 pull requests"/></a><br/><sub>authored</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/62-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="61 merged"/></a><br/><sub>merged</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/135-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="134 issues opened"/></a><br/><sub>issues opened</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/206-COMMITS-8b949e?style=for-the-badge&logo=git" alt="193 commits"/></a><br/><sub>commits</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B45.9k%20%2F%20--32.7k-a371f7?style=for-the-badge" alt="+45.9k / -32.7k lines changed"/></a><br/><sub>code changes</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/125-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="125 pull requests"/></a><br/><sub>authored</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/70-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="70 merged"/></a><br/><sub>merged</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/143-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="143 issues opened"/></a><br/><sub>issues opened</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/218-COMMITS-8b949e?style=for-the-badge&logo=git" alt="218 commits"/></a><br/><sub>commits</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B51.5k%20%2F%20--32.8k-a371f7?style=for-the-badge" alt="+51.5k / -32.8k lines changed"/></a><br/><sub>code changes</sub></td>
 </tr>
 </table>
 
-<sub>Snapshot **API-verified 2026-11-18** across all repositories, including PRs to my own projects; only **2** of the merged PRs are upstream merges (see the table below). Click any number to open the live, per-item search.</sub>
+<sub>Snapshot **API-verified 2026-11-30** across all repositories, including PRs to my own projects; only **3** of the merged PRs are upstream merges (see the table below). Click any number to open the live, per-item search.</sub>
 
 ---
 
@@ -74,7 +74,7 @@ the right thing; a local receipt is a self-check, not a CI attestation.</sub>
 ## Upstream field tests
 
 Most PRs were closed by upstream issue-link bots, not rejected on technical grounds.
-Statuses are literal and API-checked **2026-11-18**.
+Statuses are literal and API-checked **2026-11-30**.
 
 | Upstream | PR | Area | State |
 | --- | --- | --- | --- |
@@ -84,22 +84,23 @@ Statuses are literal and API-checked **2026-11-18**.
 | [recharts](https://github.com/recharts/recharts) | [#8254](https://github.com/recharts/recharts/pull/8254) | `allowDecimals=false` ticks outside the domain | closed (duplicate of #8076 policy) |
 | [crewAI](https://github.com/crewAIInc/crewAI) | [#9562](https://github.com/crewAIInc/crewAI/pull/9562) | async file processing swallowed strict-mode errors | closed with its issue |
 | [crewAI](https://github.com/crewAIInc/crewAI) | [#9561](https://github.com/crewAIInc/crewAI/pull/9561) | provider fetch overwrote `SSL_CERT_FILE` | closed with its issue (not planned) |
-| [crewAI](https://github.com/crewAIInc/crewAI) | [#9574](https://github.com/crewAIInc/crewAI/pull/9574) | `kickoff()` ignored `max_execution_time` | open, CI running (supersedes #9539) |
+| [crewAI](https://github.com/crewAIInc/crewAI) | [#9574](https://github.com/crewAIInc/crewAI/pull/9574) | `kickoff()` ignored `max_execution_time` | closed as duplicate of #9535 / #9581 |
 | [litellm](https://github.com/BerriAI/litellm) | [#52632](https://github.com/BerriAI/litellm/pull/52632) | logging recorded `builtins.input` | closed, duplicate of #52553 |
-| [gemma](https://github.com/google-deepmind/gemma) | [#833](https://github.com/google-deepmind/gemma/pull/833) | Gemma3 stopped generation on `<unused44>` | open, 6/6 checks green |
-| [llama-models](https://github.com/meta-llama/llama-models) | [#543](https://github.com/meta-llama/llama-models/pull/543) | Llama 3 tool parser raised on ordinary replies | open; CLA signature required |
+| [gemma](https://github.com/google-deepmind/gemma) | [#833](https://github.com/google-deepmind/gemma/pull/833) | Gemma3 stopped generation on `<unused44>` | closed as duplicate of #819 |
+| [llama-models](https://github.com/meta-llama/llama-models) | [#543](https://github.com/meta-llama/llama-models/pull/543) | Llama 3 tool parser raised on ordinary replies | open; CLA signed, clean, awaiting review |
 | [transformers](https://github.com/huggingface/transformers) | [#50933](https://github.com/huggingface/transformers/pull/50933) | empty corpus rows produced extra labels | closed, labelled `Code agent slop` |
 | [pydantic-ai](https://github.com/pydantic/pydantic-ai) | [#13888](https://github.com/pydantic/pydantic-ai/issues/13888) | unbracketed IPv6 `Host` header on default port | issue closed by maintainer |
-| [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open, community-reviewed |
-| [llama-agents](https://github.com/run-llama/llama-agents) | [#902](https://github.com/run-llama/llama-agents/pull/902) | `wait_for_event` overwrite of resolved waiter | open, regression test added |
+| [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; conflict resolved 2026-11-30, 66/66 green |
+| [llama-agents](https://github.com/run-llama/llama-agents) | [#902](https://github.com/run-llama/llama-agents/pull/902) | `wait_for_event` overwrite of resolved waiter | closed as duplicate of earlier fixes |
 
 Two performance ideas of mine landed upstream under maintainer PRs with an `@AaronG18`
 credit: [langgraph #9629](https://github.com/langchain-ai/langgraph/pull/9629) and
 [#9630](https://github.com/langchain-ai/langgraph/pull/9630).
 
-<sub>Self-verified fix in progress: [langgraph #9681](https://github.com/langchain-ai/langgraph/issues/9681)
-(ToolNode ignores `override(state=...)`), full diff and test evidence in the issue, PR
-ready on assignment.</sub>
+<sub>[langgraph #9681](https://github.com/langchain-ai/langgraph/issues/9681)
+(ToolNode ignores `override(state=...)`): evidence is on the issue, but two other
+contributors filed PRs first. No PR opened by me; the thread is dropped under the
+no-compete rule.</sub>
 
 ---
 
