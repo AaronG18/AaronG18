@@ -78,16 +78,17 @@ I used to call this section "Upstream field tests" because upstream PRs were the
 tests for the owned packages. That name hid the work that actually shipped in the owned
 repositories, so both are listed here now. Only merged work and active PRs with review
 activity are shown; bot-closed and duplicate submissions stay in the local archive.
-Statuses are API-checked **2026-12-08**.
+Rows are sorted by merge time, newest first, with open PRs last. Statuses are
+API-checked **2026-12-08**.
 
 ### Owned projects (merged to main)
 
 | Project | PR | Area | State |
 | --- | --- | --- | --- |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#12](https://github.com/AaronG18/langgraph-harness/pull/12) | SKILL/RULE coverage report | merged 2026-12-08 (`c9a36ba`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#14](https://github.com/AaronG18/langgraph-harness/pull/14) | stage ledger, bounded repair, audit CLI | merged 2026-12-08 (`5ebd434`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#16](https://github.com/AaronG18/langgraph-harness/pull/16) | integration tests for idle task, memory and drift | merged 2026-12-08 (`6b9e3fb`) |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#18](https://github.com/AaronG18/langgraph-harness/pull/18) | 8-GPU training queue example | merged 2026-12-08 (`429504c`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#16](https://github.com/AaronG18/langgraph-harness/pull/16) | integration tests for idle task, memory and drift | merged 2026-12-08 (`6b9e3fb`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#14](https://github.com/AaronG18/langgraph-harness/pull/14) | stage ledger, bounded repair, audit CLI | merged 2026-12-08 (`5ebd434`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#12](https://github.com/AaronG18/langgraph-harness/pull/12) | SKILL/RULE coverage report | merged 2026-12-08 (`c9a36ba`) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#15](https://github.com/AaronG18/verifiable-contributions/pull/15) | per-change-point test-sensitivity audit | merged 2026-11-13 (v0.5.0) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#14](https://github.com/AaronG18/verifiable-contributions/pull/14) | monorepo support and local policy preflight | merged 2026-11-12 (v0.4.0) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#12](https://github.com/AaronG18/verifiable-contributions/pull/12) | secret/env failure classification | merged 2026-11-12 (v0.3.1) |
@@ -96,9 +97,9 @@ Statuses are API-checked **2026-12-08**.
 
 | Upstream | PR | Area | State |
 | --- | --- | --- | --- |
-| [anyio](https://github.com/agronholm/anyio) | [#1471](https://github.com/agronholm/anyio/pull/1471) | lazy importer `dir()` missed submodules | **merged 2026-11-13** (`4d53ea15`) |
-| [recharts](https://github.com/recharts/recharts) | [#8192](https://github.com/recharts/recharts/pull/8192) | `getNiceTickValues()` infinite domains | **merged 2026-11-17** (`548327520b0d`) |
 | [recharts](https://github.com/recharts/recharts) | [#8208](https://github.com/recharts/recharts/pull/8208) | `rangeStep()` infinite-loop cap | **merged 2026-11-18** (`070b2f790002`) |
+| [recharts](https://github.com/recharts/recharts) | [#8192](https://github.com/recharts/recharts/pull/8192) | `getNiceTickValues()` infinite domains | **merged 2026-11-17** (`548327520b0d`) |
+| [anyio](https://github.com/agronholm/anyio) | [#1471](https://github.com/agronholm/anyio/pull/1471) | lazy importer `dir()` missed submodules | **merged 2026-11-13** (`4d53ea15`) |
 | [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; community review; conflict resolved 2026-11-30, 66/66 green |
 
 Two performance ideas of mine landed upstream under maintainer PRs with an `@AaronG18`
