@@ -38,7 +38,7 @@
 I work on the infrastructure around **LLM agents and RAG pipelines**: how an agent
 gets its instructions, how its tool calls are governed, and how anyone can verify
 that a change is actually covered by tests. The two packages below are the concrete
-result; the upstream PRs after them are the field tests.
+result; the upstream PRs after them are external validation.
 
 ---
 
