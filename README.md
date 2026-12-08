@@ -72,9 +72,27 @@ the right thing; a local receipt is a self-check, not a CI attestation.</sub>
 
 ---
 
-## Upstream field tests
+## Merged work
 
-Only merged PRs and active PRs with review activity are listed here. Bot-closed and duplicate submissions stay in the local contribution archive. Statuses are literal and API-checked **2026-12-08**.
+I used to call this section "Upstream field tests" because upstream PRs were the field
+tests for the owned packages. That name hid the work that actually shipped in the owned
+repositories, so both are listed here now. Only merged work and active PRs with review
+activity are shown; bot-closed and duplicate submissions stay in the local archive.
+Statuses are API-checked **2026-12-08**.
+
+### Owned projects (merged to main)
+
+| Project | PR | Area | State |
+| --- | --- | --- | --- |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#12](https://github.com/AaronG18/langgraph-harness/pull/12) | SKILL/RULE coverage report | merged 2026-12-08 (`c9a36ba`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#14](https://github.com/AaronG18/langgraph-harness/pull/14) | stage ledger, bounded repair, audit CLI | merged 2026-12-08 (`5ebd434`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#16](https://github.com/AaronG18/langgraph-harness/pull/16) | integration tests for idle task, memory and drift | merged 2026-12-08 (`6b9e3fb`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#18](https://github.com/AaronG18/langgraph-harness/pull/18) | 8-GPU training queue example | merged 2026-12-08 (`429504c`) |
+| [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#15](https://github.com/AaronG18/verifiable-contributions/pull/15) | per-change-point test-sensitivity audit | merged 2026-11-13 (v0.5.0) |
+| [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#14](https://github.com/AaronG18/verifiable-contributions/pull/14) | monorepo support and local policy preflight | merged 2026-11-12 (v0.4.0) |
+| [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#12](https://github.com/AaronG18/verifiable-contributions/pull/12) | secret/env failure classification | merged 2026-11-12 (v0.3.1) |
+
+### Upstream contributions
 
 | Upstream | PR | Area | State |
 | --- | --- | --- | --- |
