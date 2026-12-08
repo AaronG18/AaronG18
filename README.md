@@ -74,12 +74,9 @@ the right thing; a local receipt is a self-check, not a CI attestation.</sub>
 
 ## Merged work
 
-I used to call this section "Upstream field tests" because upstream PRs were the field
-tests for the owned packages. That name hid the work that actually shipped in the owned
-repositories, so both are listed here now. Only merged work and active PRs with review
-activity are shown; bot-closed and duplicate submissions stay in the local archive.
-Rows are sorted by merge time, newest first, with open PRs last. Statuses are
-API-checked **2026-12-08**.
+Merged work across owned projects and upstream repositories, plus active PRs with review
+activity. Rows are sorted by merge time, newest first. Statuses are API-checked
+**2026-12-08**.
 
 ### Owned projects (merged to main)
 
