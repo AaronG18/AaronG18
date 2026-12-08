@@ -54,7 +54,7 @@ document, and `create_agent` has one global prompt. `langgraph-harness` fills th
 `@harnessed(harness)` binds a Markdown HARNESS to one node, exposes it via
 `current_harness()`, validates the node's output against `MUST` / `MUST NOT` rules, and
 `harness_gate()` routes violations to a repair node. LLM-agnostic; verified end-to-end
-with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds per-stage ledgers, bounded repair gates and an `audit` CLI that measures compliance and first-pass rates; see the [one-page pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf). 120 tests now cover the three real agent failure modes plus a full 8-GPU training-queue flow; CI requires that flow on every PR. PyPI serves 0.9.0.
+with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds per-stage ledgers, bounded repair gates and an `audit` CLI that measures compliance and first-pass rates; see the [one-page pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf). 123 tests now cover the agent failure modes, the full 8-GPU flow, SQLite restart persistence, a real process launcher with idempotent operation keys and an independent supervisor; CI requires both integration jobs. PyPI serves 0.9.0.
 
 ### [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) — prove tests exercise a diff
 [![License](https://img.shields.io/github/license/AaronG18/verifiable-contributions?style=for-the-badge&color=8b949e)](https://github.com/AaronG18/verifiable-contributions/blob/main/LICENSE)
