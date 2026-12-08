@@ -45,7 +45,7 @@ result; the upstream PRs after them are external validation.
 ## Owned projects
 
 ### [langgraph-harness](https://github.com/AaronG18/langgraph-harness) — per-node harness for LangGraph agents
-[![PyPI](https://img.shields.io/pypi/v/langgraph-harness?style=for-the-badge&color=3fb950)](https://pypi.org/project/langgraph-harness/)
+[![PyPI](https://img.shields.io/pypi/v/langgraph-harness?style=for-the-badge&color=3fb950&cache=20261209)](https://pypi.org/project/langgraph-harness/)
 [![Release](https://img.shields.io/github/v/release/AaronG18/langgraph-harness?style=for-the-badge&color=3fb950)](https://github.com/AaronG18/langgraph-harness/releases)
 [![License](https://img.shields.io/github/license/AaronG18/langgraph-harness?style=for-the-badge&color=8b949e)](https://github.com/AaronG18/langgraph-harness/blob/main/LICENSE)
 
