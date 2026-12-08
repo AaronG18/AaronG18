@@ -74,7 +74,7 @@ the right thing; a local receipt is a self-check, not a CI attestation.</sub>
 ## Upstream field tests
 
 Most PRs were closed by upstream issue-link bots, not rejected on technical grounds.
-Statuses are literal and API-checked **2026-11-30**.
+Statuses are literal and API-checked **2026-11-30**. A follow-up sweep on **2026-12-08** found no state changes; a first review nudge was posted on llama-models #543 (comment 7532002558).
 
 | Upstream | PR | Area | State |
 | --- | --- | --- | --- |
@@ -84,10 +84,10 @@ Statuses are literal and API-checked **2026-11-30**.
 | [recharts](https://github.com/recharts/recharts) | [#8254](https://github.com/recharts/recharts/pull/8254) | `allowDecimals=false` ticks outside the domain | closed (duplicate of #8076 policy) |
 | [crewAI](https://github.com/crewAIInc/crewAI) | [#9562](https://github.com/crewAIInc/crewAI/pull/9562) | async file processing swallowed strict-mode errors | closed with its issue |
 | [crewAI](https://github.com/crewAIInc/crewAI) | [#9561](https://github.com/crewAIInc/crewAI/pull/9561) | provider fetch overwrote `SSL_CERT_FILE` | closed with its issue (not planned) |
-| [crewAI](https://github.com/crewAIInc/crewAI) | [#9574](https://github.com/crewAIInc/crewAI/pull/9574) | `kickoff()` ignored `max_execution_time` | closed as duplicate of #9535 / #9581 |
+| [crewAI](https://github.com/crewAIInc/crewAI) | [#9574](https://github.com/crewAIInc/crewAI/pull/9574) | `kickoff()` ignored `max_execution_time` | closed as duplicate of #9535 / #9581; issue #9534 later deleted |
 | [litellm](https://github.com/BerriAI/litellm) | [#52632](https://github.com/BerriAI/litellm/pull/52632) | logging recorded `builtins.input` | closed, duplicate of #52553 |
 | [gemma](https://github.com/google-deepmind/gemma) | [#833](https://github.com/google-deepmind/gemma/pull/833) | Gemma3 stopped generation on `<unused44>` | closed as duplicate of #819 |
-| [llama-models](https://github.com/meta-llama/llama-models) | [#543](https://github.com/meta-llama/llama-models/pull/543) | Llama 3 tool parser raised on ordinary replies | open; CLA signed, clean, awaiting review |
+| [llama-models](https://github.com/meta-llama/llama-models) | [#543](https://github.com/meta-llama/llama-models/pull/543) | Llama 3 tool parser raised on ordinary replies | open; CLA signed, clean, review requested 2026-12-08 |
 | [transformers](https://github.com/huggingface/transformers) | [#50933](https://github.com/huggingface/transformers/pull/50933) | empty corpus rows produced extra labels | closed, labelled `Code agent slop` |
 | [pydantic-ai](https://github.com/pydantic/pydantic-ai) | [#13888](https://github.com/pydantic/pydantic-ai/issues/13888) | unbracketed IPv6 `Host` header on default port | issue closed by maintainer |
 | [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; conflict resolved 2026-11-30, 66/66 green |
