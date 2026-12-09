@@ -76,19 +76,24 @@ the right thing; a local receipt is a self-check, not a CI attestation.</sub>
 
 Merged work across owned projects and upstream repositories, plus active PRs with review
 activity. Rows are sorted by merge time, newest first. Statuses are API-checked
-**2026-12-08**.
+**2026-12-09**.
 
 ### Owned projects (merged to main)
 
 | Project | PR | Area | State |
 | --- | --- | --- | --- |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#18](https://github.com/AaronG18/langgraph-harness/pull/18) | 8-GPU training queue example | merged 2026-12-08 (`429504c`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#16](https://github.com/AaronG18/langgraph-harness/pull/16) | integration tests for idle task, memory and drift | merged 2026-12-08 (`6b9e3fb`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#14](https://github.com/AaronG18/langgraph-harness/pull/14) | stage ledger, bounded repair, audit CLI | merged 2026-12-08 (`5ebd434`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#12](https://github.com/AaronG18/langgraph-harness/pull/12) | SKILL/RULE coverage report | merged 2026-12-08 (`c9a36ba`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#24](https://github.com/AaronG18/langgraph-harness/pull/24) | real LangGraph Agent Server E2E | merged 2026-12-09 (`183572e`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#22](https://github.com/AaronG18/langgraph-harness/pull/22) | SQLite restart, real process launcher, supervisor CI | merged 2026-12-08 (`fffd41d`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#20](https://github.com/AaronG18/langgraph-harness/pull/20) | full training-flow CI gate | merged 2026-12-08 (`5fccd21`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#18](https://github.com/AaronG18/langgraph-harness/pull/18) | 8-GPU training queue example | merged 2026-12-08 (`99b1078`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#16](https://github.com/AaronG18/langgraph-harness/pull/16) | integration tests for idle task, memory and drift | merged 2026-12-08 (`520998c`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#14](https://github.com/AaronG18/langgraph-harness/pull/14) | stage ledger, bounded repair, audit CLI | merged 2026-12-08 (`6c4de7a`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#12](https://github.com/AaronG18/langgraph-harness/pull/12) | SKILL/RULE coverage report | merged 2026-12-08 (`89e1539`) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#15](https://github.com/AaronG18/verifiable-contributions/pull/15) | per-change-point test-sensitivity audit | merged 2026-11-13 (v0.5.0) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#14](https://github.com/AaronG18/verifiable-contributions/pull/14) | monorepo support and local policy preflight | merged 2026-11-12 (v0.4.0) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#12](https://github.com/AaronG18/verifiable-contributions/pull/12) | secret/env failure classification | merged 2026-11-12 (v0.3.1) |
+
+<sub>On 2026-12-09 the `langgraph-harness` `main` history was rewritten; the SHAs above are the current commits on `main`, while the GitHub PR pages still show the original squash SHAs for #12-#29.</sub>
 
 ### Upstream contributions
 
