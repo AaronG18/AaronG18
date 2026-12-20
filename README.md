@@ -21,15 +21,15 @@
 
 <table>
 <tr>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/125-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="125 pull requests"/></a><br/><sub>authored</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/70-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="70 merged"/></a><br/><sub>merged</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/143-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="143 issues opened"/></a><br/><sub>issues opened</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/218-COMMITS-8b949e?style=for-the-badge&logo=git" alt="218 commits"/></a><br/><sub>commits</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B51.5k%20%2F%20--32.8k-a371f7?style=for-the-badge" alt="+51.5k / -32.8k lines changed"/></a><br/><sub>code changes</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/141-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="125 pull requests"/></a><br/><sub>authored</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/83-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="70 merged"/></a><br/><sub>merged</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/156-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="143 issues opened"/></a><br/><sub>issues opened</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/258-COMMITS-8b949e?style=for-the-badge&logo=git" alt="218 commits"/></a><br/><sub>commits</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B56.5k%20%2F%20--34.9k-a371f7?style=for-the-badge" alt="+56.5k / -34.9k lines changed"/></a><br/><sub>code changes</sub></td>
 </tr>
 </table>
 
-<sub>Snapshot **API-verified 2026-11-30** across all repositories, including PRs to my own projects; only **3** of the merged PRs are upstream merges (see the table below). Click any number to open the live, per-item search.</sub>
+<sub>Snapshot **API-verified 2026-12-21** across all repositories, including PRs to my own projects; only **4** of the merged PRs are upstream merges (see the table below). Click any number to open the live, per-item search.</sub>
 
 ---
 
@@ -54,7 +54,7 @@ document, and `create_agent` has one global prompt. `langgraph-harness` fills th
 `@harnessed(harness)` binds a Markdown HARNESS to one node, exposes it via
 `current_harness()`, validates the node's output against `MUST` / `MUST NOT` rules, and
 `harness_gate()` routes violations to a repair node. LLM-agnostic; verified end-to-end
-with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds per-stage ledgers, bounded repair gates and an `audit` CLI that measures compliance and first-pass rates; see the [one-page pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf). 123 tests now cover the agent failure modes, the full 8-GPU flow, SQLite restart persistence, a real process launcher with idempotent operation keys, an independent supervisor and a real LangGraph Agent Server E2E; CI requires all three integration jobs. PyPI serves 0.9.0. [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31) adds `coverage --suggest`, which proposes ready-to-paste annotations for the prose-only rules the coverage report already flags; 130 tests pass.
+with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds per-stage ledgers, bounded repair gates and an `audit` CLI that measures compliance and first-pass rates; see the [one-page pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf). 123 tests now cover the agent failure modes, the full 8-GPU flow, SQLite restart persistence, a real process launcher with idempotent operation keys, an independent supervisor and a real LangGraph Agent Server E2E; CI requires all three integration jobs. PyPI serves 0.9.0. [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31) adds `coverage --suggest`, which proposes ready-to-paste annotations for the prose-only rules the coverage report already flags; 130 tests pass. [v0.11.0](https://github.com/AaronG18/langgraph-harness/pull/32) adds a conservative OSS issue-triage API and CLI for soft claims, placeholder PRs, collaborator-only gates and environment-only failures; 150 core tests and all 7 CI jobs pass.
 
 ### [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) — prove tests exercise a diff
 [![License](https://img.shields.io/github/license/AaronG18/verifiable-contributions?style=for-the-badge&color=8b949e)](https://github.com/AaronG18/verifiable-contributions/blob/main/LICENSE)
@@ -84,12 +84,14 @@ assets.
 
 Merged work across owned projects and upstream repositories, plus active PRs with review
 activity. Rows are sorted by merge time, newest first. Statuses are API-checked
-**2026-12-13**.
+**2026-12-21**.
 
 ### Owned projects (merged to main)
 
 | Project | PR | Area | State |
 | --- | --- | --- | --- |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#32](https://github.com/AaronG18/langgraph-harness/pull/32) | conservative OSS issue triage API and CLI | merged 2026-12-21 (`986c7c7`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#31](https://github.com/AaronG18/langgraph-harness/pull/31) | `coverage --suggest` annotations | merged 2026-12-20 (`037eb94`) |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#24](https://github.com/AaronG18/langgraph-harness/pull/24) | real LangGraph Agent Server E2E | merged 2026-12-09 (`183572e`) |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#22](https://github.com/AaronG18/langgraph-harness/pull/22) | SQLite restart, real process launcher, supervisor CI | merged 2026-12-08 (`fffd41d`) |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#20](https://github.com/AaronG18/langgraph-harness/pull/20) | full training-flow CI gate | merged 2026-12-08 (`5fccd21`) |
@@ -107,11 +109,11 @@ activity. Rows are sorted by merge time, newest first. Statuses are API-checked
 
 | Upstream | PR | Area | State |
 | --- | --- | --- | --- |
+| [LightRAG](https://github.com/HKUDS/LightRAG) | [#5182](https://github.com/HKUDS/LightRAG/pull/5182) | Faiss vector store: reject a non-positive `top_k` instead of a bare `AssertionError` | **merged 2026-12-13** (`1233942`); 6/6 CI green; maintainer moved the refusal cases into `test_faiss_deferred_delete.py` |
 | [recharts](https://github.com/recharts/recharts) | [#8208](https://github.com/recharts/recharts/pull/8208) | `rangeStep()` infinite-loop cap | **merged 2026-11-18** (`070b2f790002`) |
 | [recharts](https://github.com/recharts/recharts) | [#8192](https://github.com/recharts/recharts/pull/8192) | `getNiceTickValues()` infinite domains | **merged 2026-11-17** (`548327520b0d`) |
 | [anyio](https://github.com/agronholm/anyio) | [#1471](https://github.com/agronholm/anyio/pull/1471) | lazy importer `dir()` missed submodules | **merged 2026-11-13** (`4d53ea15`) |
 | [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; community review; conflict resolved 2026-11-30, 66/66 green |
-| [LightRAG](https://github.com/HKUDS/LightRAG) | [#5182](https://github.com/HKUDS/LightRAG/pull/5182) | Faiss vector store: reject a non-positive `top_k` instead of a bare `AssertionError` | **merged 2026-12-13** (`1233942`); 6/6 CI green; maintainer moved the refusal cases into `test_faiss_deferred_delete.py` |
 | [apache/jena](https://github.com/apache/jena) | [#4538](https://github.com/apache/jena/pull/4538) | GH-4496: do not linearize a join with a DISTINCT/REDUCED right side | **open 2026-12-13**; awaiting review |
 | [github-mcp-server](https://github.com/github/github-mcp-server) | [#4090](https://github.com/github/github-mcp-server/pull/4090) | `sub_issue_write` description names remove/reprioritize | **open 2026-12-13**; license check passed |
 
