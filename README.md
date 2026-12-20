@@ -4,7 +4,7 @@
 
 **`build agent -> enforce rules -> verify evidence -> publish`**
 
-<sub>AI Agent + RAG engineer. Two owned Python packages. Upstream contributions to LLM infrastructure.</sub>
+<sub>AI Agent + RAG engineer. Three owned Python projects. Upstream contributions to LLM infrastructure.</sub>
 
 </div>
 
@@ -69,6 +69,14 @@ adopted in my own
 
 <sub>Honest boundary: a receipt is a reproducible measurement, not proof the test asserts
 the right thing; a local receipt is a self-check, not a CI attestation.</sub>
+
+### [ai-agent-kg-rag](https://github.com/AaronG18/ai-agent-kg-rag) - shared inventory and HARNESS assets
+
+Agent, knowledge-graph and RAG fixes reuse the same repos and the same node rules. This
+hub records the local inventory (upstream, fork and role for each repo), carries four
+node HARNESS documents in the `langgraph-harness` format, and reuses the FalkorDB, Jena
+and LightRAG skill files. Eleven tests check the inventory, rule parsing and the copied
+assets.
 
 ---
 
