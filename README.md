@@ -21,24 +21,23 @@
 
 <table>
 <tr>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/154-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="154 pull requests"/></a><br/><sub>authored</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/93-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="93 merged"/></a><br/><sub>merged</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/167-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="167 issues opened"/></a><br/><sub>issues opened</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/279-COMMITS-8b949e?style=for-the-badge&logo=git" alt="279 commits"/></a><br/><sub>commits</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B57.8k%20%2F%20--34.9k-a371f7?style=for-the-badge" alt="+57.8k / -34.9k lines changed"/></a><br/><sub>code changes</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/155-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="155 pull requests"/></a><br/><sub>authored</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/94-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="94 merged"/></a><br/><sub>merged</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/168-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="168 issues opened"/></a><br/><sub>issues opened</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/280-COMMITS-8b949e?style=for-the-badge&logo=git" alt="280 commits"/></a><br/><sub>commits</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B57.9k%20%2F%20--34.9k-a371f7?style=for-the-badge" alt="+57.9k / -34.9k lines changed"/></a><br/><sub>code changes</sub></td>
 </tr>
 </table>
 
-<sub>Snapshot **API-verified 2026-12-21 (19:57 UTC+8)** across all repositories, including PRs to my own projects; only **4** of the merged PRs are upstream merges (see the table below). Click any number to open the live, per-item search.</sub>
+<sub>Snapshot **API-verified 2026-12-21 (20:54 UTC+8)** across all repositories, including PRs to my own projects; only **4** of the merged PRs are upstream merges (see the table below). Click any number to open the live, per-item search.</sub>
 
 ---
 
 ## What I build
 
-I work on the infrastructure around **LLM agents and RAG pipelines**: how an agent
-gets its instructions, how its tool calls are governed, and how anyone can verify
-that a change is actually covered by tests. The two packages below are the concrete
-result; the upstream PRs after them are external validation.
+I work on **LLM agents and RAG pipelines**: how an agent gets its instructions, how its
+tool calls are governed, and how anyone can verify a change is covered by tests. The two
+packages below are the result; the upstream PRs after them are external validation.
 
 ---
 
@@ -54,7 +53,7 @@ document, and `create_agent` has one global prompt. `langgraph-harness` fills th
 `@harnessed(harness)` binds a Markdown HARNESS to one node, exposes it via
 `current_harness()`, validates the node's output against `MUST` / `MUST NOT` rules, and
 `harness_gate()` routes violations to a repair node. LLM-agnostic; verified end-to-end
-with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds per-stage ledgers, bounded repair gates and an `audit` CLI that measures compliance and first-pass rates; see the [one-page pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf). 123 tests now cover the agent failure modes, the full 8-GPU flow, SQLite restart persistence, a real process launcher with idempotent operation keys, an independent supervisor and a real LangGraph Agent Server E2E; CI requires all three integration jobs. PyPI serves 0.9.0. [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31) adds `coverage --suggest`, proposing ready-to-paste annotations for prose-only rules; 130 tests pass. [v0.11.0](https://github.com/AaronG18/langgraph-harness/pull/32) adds a conservative OSS issue-triage API and CLI. Versions [v0.12.0](https://github.com/AaronG18/langgraph-harness/pull/34) to [v0.18.0](https://github.com/AaronG18/langgraph-harness/pull/46) harden the claim patterns: direct work intent, `assign me`, posted branches, referencing PRs, the smolagents gate, PR-number announcements, noun mentions and typographic apostrophes. [v0.19.0](https://github.com/AaronG18/langgraph-harness/pull/48) ignores sha/default-branch tree links, and [v0.20.0](https://github.com/AaronG18/langgraph-harness/pull/50) requires `Branch:`/`fix/` refs to name a branch instead of CI `refs/pull/...` or prose; 221 core tests pass and all 7 CI jobs are green.
+with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds per-stage ledgers, bounded repair gates and an `audit` CLI that measures compliance and first-pass rates; see the [one-page pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf). Tests cover the agent failure modes, the 8-GPU flow, SQLite restart, the process launcher, an independent supervisor and a real Agent Server E2E; CI runs all three integration jobs. PyPI serves 0.9.0. [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31) adds `coverage --suggest`, proposing ready-to-paste annotations for prose-only rules; 130 tests pass. [v0.11.0](https://github.com/AaronG18/langgraph-harness/pull/32) adds a conservative OSS issue-triage API and CLI. Versions [v0.12.0](https://github.com/AaronG18/langgraph-harness/pull/34) to [v0.18.0](https://github.com/AaronG18/langgraph-harness/pull/46) harden the claim patterns (work intent, `assign me`, posted branches, referencing PRs, the smolagents gate, numbered announcements, apostrophes); [v0.19.0](https://github.com/AaronG18/langgraph-harness/pull/48) ignores sha/default-branch tree links, [v0.20.0](https://github.com/AaronG18/langgraph-harness/pull/50) needs `Branch:`/`fix/` refs to name a branch, and [v0.21.0](https://github.com/AaronG18/langgraph-harness/pull/52) needs `help` to name the change; 238 tests pass, 7/7 CI jobs green.
 
 ### [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) — prove tests exercise a diff
 [![License](https://img.shields.io/github/license/AaronG18/verifiable-contributions?style=for-the-badge&color=8b949e)](https://github.com/AaronG18/verifiable-contributions/blob/main/LICENSE)
@@ -72,7 +71,7 @@ the right thing; a local receipt is a self-check, not a CI attestation.</sub>
 
 ### [ai-agent-kg-rag](https://github.com/AaronG18/ai-agent-kg-rag) - shared inventory and HARNESS assets
 
-Agent, knowledge-graph and RAG fixes reuse the same repos and the same node rules. This
+Agent, KG and RAG fixes reuse the same repos and node rules. This
 hub records the local inventory (upstream, fork and role for each repo), carries four
 node HARNESS documents in the `langgraph-harness` format, and reuses the FalkorDB, Jena
 and LightRAG skill files. Eleven tests check the inventory, rule parsing and the copied
@@ -90,6 +89,7 @@ activity. Rows are sorted by merge time, newest first. Statuses are API-checked
 
 | Project | PR | Area | State |
 | --- | --- | --- | --- |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#52](https://github.com/AaronG18/langgraph-harness/pull/52) | require `help` to name the change in triage claims | merged 2026-12-21 (`40b36cf`) |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#50](https://github.com/AaronG18/langgraph-harness/pull/50) | require Branch:/fix/ refs in triage to name a branch | merged 2026-12-21 (`d48b9ed`) |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#48](https://github.com/AaronG18/langgraph-harness/pull/48) | ignore sha/default-branch tree links in triage claims | merged 2026-12-21 (`2c5d8ac`) |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#46](https://github.com/AaronG18/langgraph-harness/pull/46) | match typographic apostrophes in triage claims | merged 2026-12-21 (`9929ccb`) |
@@ -112,7 +112,7 @@ activity. Rows are sorted by merge time, newest first. Statuses are API-checked
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#14](https://github.com/AaronG18/verifiable-contributions/pull/14) | monorepo support and local policy preflight | merged 2026-11-12 (v0.4.0) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#12](https://github.com/AaronG18/verifiable-contributions/pull/12) | secret/env failure classification | merged 2026-11-12 (v0.3.1) |
 
-<sub>On 2026-12-09 the `langgraph-harness` `main` history was rewritten; the SHAs above are the current commits on `main`, while the GitHub PR pages still show the original squash SHAs for #12-#29.</sub>
+<sub>SHAs are current `langgraph-harness` `main` commits after a 2026-12-09 history rewrite; PR pages still show the original squash SHAs for #12-#29.</sub>
 
 ### Upstream contributions
 
