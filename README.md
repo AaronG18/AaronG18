@@ -119,8 +119,6 @@ merge time, newest first. Statuses API-checked **2026-12-21**.
 
 | Upstream | PR | Area | State |
 | --- | --- | --- | --- |
-| [networkx](https://github.com/networkx/networkx) | [#9155](https://github.com/networkx/networkx/pull/9155) | HITS SVD: explicit `rng` for seeded RNGs in prerelease CI | **open 2026-12-21**; 41/41 CI green incl. prerelease jobs |
-| [FalkorDB](https://github.com/FalkorDB/FalkorDB) | [#4366](https://github.com/FalkorDB/FalkorDB/pull/4366) | shared-break verdict wording in dashboard and `/perf` | **open 2026-12-21**; 5 new tests pass |
 | [LightRAG](https://github.com/HKUDS/LightRAG) | [#5182](https://github.com/HKUDS/LightRAG/pull/5182) | Faiss: reject non-positive `top_k` instead of `AssertionError` | **merged 2026-12-13** (`1233942`); 6/6 CI green; cases moved to `test_faiss_deferred_delete.py` |
 | [recharts](https://github.com/recharts/recharts) | [#8208](https://github.com/recharts/recharts/pull/8208) | `rangeStep()` infinite-loop cap | **merged 2026-11-18** (`070b2f790002`) |
 | [recharts](https://github.com/recharts/recharts) | [#8192](https://github.com/recharts/recharts/pull/8192) | `getNiceTickValues()` infinite domains | **merged 2026-11-17** (`548327520b0d`) |
