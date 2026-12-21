@@ -21,10 +21,10 @@
 
 <table>
 <tr>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/142-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="142 pull requests"/></a><br/><sub>authored</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/144-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="144 pull requests"/></a><br/><sub>authored</sub></td>
 <td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/84-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="84 merged"/></a><br/><sub>merged</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/156-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="143 issues opened"/></a><br/><sub>issues opened</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/258-COMMITS-8b949e?style=for-the-badge&logo=git" alt="218 commits"/></a><br/><sub>commits</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/158-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="158 issues opened"/></a><br/><sub>issues opened</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/261-COMMITS-8b949e?style=for-the-badge&logo=git" alt="261 commits"/></a><br/><sub>commits</sub></td>
 <td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B56.7k%20%2F%20--34.9k-a371f7?style=for-the-badge" alt="+56.7k / -34.9k lines changed"/></a><br/><sub>code changes</sub></td>
 </tr>
 </table>
@@ -109,6 +109,7 @@ activity. Rows are sorted by merge time, newest first. Statuses are API-checked
 
 | Upstream | PR | Area | State |
 | --- | --- | --- | --- |
+| [networkx](https://github.com/networkx/networkx) | [#9155](https://github.com/networkx/networkx/pull/9155) | HITS SVD: pass explicit `rng` so a seeded global RNG cannot fail prerelease CI | **open 2026-12-21**; 41/41 CI green incl. all prerelease jobs |
 | [FalkorDB](https://github.com/FalkorDB/FalkorDB) | [#4366](https://github.com/FalkorDB/FalkorDB/pull/4366) | shared-break verdict wording across dashboard, summary and `/perf` reply | **open 2026-12-21**; 5 new tests pass |
 | [LightRAG](https://github.com/HKUDS/LightRAG) | [#5182](https://github.com/HKUDS/LightRAG/pull/5182) | Faiss vector store: reject a non-positive `top_k` instead of a bare `AssertionError` | **merged 2026-12-13** (`1233942`); 6/6 CI green; maintainer moved the refusal cases into `test_faiss_deferred_delete.py` |
 | [recharts](https://github.com/recharts/recharts) | [#8208](https://github.com/recharts/recharts/pull/8208) | `rangeStep()` infinite-loop cap | **merged 2026-11-18** (`070b2f790002`) |
