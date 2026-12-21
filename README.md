@@ -21,15 +21,15 @@
 
 <table>
 <tr>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/158-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="158 pull requests"/></a><br/><sub>authored</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/159-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="159 pull requests"/></a><br/><sub>authored</sub></td>
 <td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/97-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="97 merged"/></a><br/><sub>merged</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/171-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="171 issues opened"/></a><br/><sub>issues opened</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/287-COMMITS-8b949e?style=for-the-badge&logo=git" alt="287 commits"/></a><br/><sub>commits</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/172-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="172 issues opened"/></a><br/><sub>issues opened</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/289-COMMITS-8b949e?style=for-the-badge&logo=git" alt="289 commits"/></a><br/><sub>commits</sub></td>
 <td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B58.3k%20%2F%20--35.0k-a371f7?style=for-the-badge" alt="+58.3k / -35.0k lines changed"/></a><br/><sub>code changes</sub></td>
 </tr>
 </table>
 
-<sub>Snapshot **API-verified 2026-12-22 (01:42 UTC+8)** across all repositories, including PRs to my own projects; only **4** merged PRs are upstream merges (see below). Click any number for the live search.</sub>
+<sub>Snapshot **API-verified 2026-12-22 (02:45 UTC+8)** across all repositories, including PRs to my own projects; only **4** merged PRs are upstream merges (see below). Click any number for the live search.</sub>
 
 ---
 
