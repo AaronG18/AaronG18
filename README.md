@@ -21,15 +21,15 @@
 
 <table>
 <tr>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/159-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="159 pull requests"/></a><br/><sub>authored</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/97-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="97 merged"/></a><br/><sub>merged</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/161-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="161 pull requests"/></a><br/><sub>authored</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/98-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="98 merged"/></a><br/><sub>merged</sub></td>
 <td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/172-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="172 issues opened"/></a><br/><sub>issues opened</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/289-COMMITS-8b949e?style=for-the-badge&logo=git" alt="289 commits"/></a><br/><sub>commits</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/291-COMMITS-8b949e?style=for-the-badge&logo=git" alt="291 commits"/></a><br/><sub>commits</sub></td>
 <td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B58.3k%20%2F%20--35.0k-a371f7?style=for-the-badge" alt="+58.3k / -35.0k lines changed"/></a><br/><sub>code changes</sub></td>
 </tr>
 </table>
 
-<sub>Snapshot **API-verified 2026-12-27 (11:09 UTC+8)** across all repositories, including PRs to my own projects; only **4** merged PRs are upstream merges (see below). Click any number for the live search.</sub>
+<sub>Snapshot **API-verified 2026-12-27 (16:30 UTC+8)** across all repositories, including PRs to my own projects; only **4** merged PRs are upstream merges (see below). Click any number for the live search.</sub>
 
 ---
 
@@ -44,7 +44,7 @@ packages below are the result; the upstream PRs are external validation.
 ## Owned projects
 
 ### [langgraph-harness](https://github.com/AaronG18/langgraph-harness) — per-node harness for LangGraph agents
-[![PyPI](https://img.shields.io/pypi/v/langgraph-harness?style=for-the-badge&color=3fb950&cache=20261209)](https://pypi.org/project/langgraph-harness/)
+[![PyPI](https://img.shields.io/pypi/v/langgraph-harness?style=for-the-badge&color=3fb950&cache=20261227)](https://pypi.org/project/langgraph-harness/)
 [![Release](https://img.shields.io/github/v/release/AaronG18/langgraph-harness?style=for-the-badge&color=3fb950)](https://github.com/AaronG18/langgraph-harness/releases)
 [![License](https://img.shields.io/github/license/AaronG18/langgraph-harness?style=for-the-badge&color=8b949e)](https://github.com/AaronG18/langgraph-harness/blob/main/LICENSE)
 
@@ -53,7 +53,7 @@ document, and `create_agent` has one global prompt. `langgraph-harness` fills th
 `@harnessed(harness)` binds a Markdown HARNESS to one node, exposes it via
 `current_harness()`, validates the node's output against `MUST` / `MUST NOT` rules, and
 `harness_gate()` routes violations to a repair node. LLM-agnostic; verified end-to-end
-with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds stage ledgers, bounded repair gates and an `audit` CLI for compliance and first-pass rates ([pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf)). Tests cover agent failure modes, the 8-GPU flow, SQLite restart, the launcher, a supervisor and an Agent Server E2E; CI runs three integration jobs. PyPI serves 0.9.0. [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31) adds `coverage --suggest` for prose-only rules. [v0.11.0](https://github.com/AaronG18/langgraph-harness/pull/32) adds a conservative OSS issue-triage API and CLI. Versions [v0.12.0](https://github.com/AaronG18/langgraph-harness/pull/34) to [v0.18.0](https://github.com/AaronG18/langgraph-harness/pull/46) harden the claim patterns (work intent, `assign me`, branches, referencing PRs, the smolagents gate, numbered announcements, apostrophes); [v0.19.0](https://github.com/AaronG18/langgraph-harness/pull/48) ignores sha/default-branch tree links, [v0.20.0](https://github.com/AaronG18/langgraph-harness/pull/50) needs `Branch:`/`fix/` refs to name a branch, [v0.21.0](https://github.com/AaronG18/langgraph-harness/pull/52) needs `help` to name the change, [v0.22.0](https://github.com/AaronG18/langgraph-harness/pull/54) catches `contribute`/`put together`, [v0.23.0](https://github.com/AaronG18/langgraph-harness/pull/56) adds ready branches and patch offers, [v0.24.0](https://github.com/AaronG18/langgraph-harness/pull/58) catches spelled-out "pull request" claims; 283 tests pass, 7/7 CI jobs green.
+with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds stage ledgers, bounded repair gates and an `audit` CLI for compliance and first-pass rates ([pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf)). Tests cover agent failure modes, the 8-GPU flow, SQLite restart, the launcher, a supervisor and an Agent Server E2E; CI runs three integration jobs. PyPI serves 0.25.0 (published 2026-12-27). [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31) adds `coverage --suggest` for prose-only rules. [v0.11.0](https://github.com/AaronG18/langgraph-harness/pull/32) adds a conservative OSS issue-triage API and CLI. [v0.12.0](https://github.com/AaronG18/langgraph-harness/pull/34)-[v0.24.0](https://github.com/AaronG18/langgraph-harness/pull/58) harden claim patterns (work intent, `assign me`, branches, PRs, gates, apostrophes, `help`, `contribute`, ready branches, spelled-out "pull request"); [v0.25.0](https://github.com/AaronG18/langgraph-harness/pull/59) adds the networkx gate, spelled-out `No` answers and an optional-dependency guard; 301 tests pass (2 optional skips), 7/7 CI jobs green.
 
 ### [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) — prove tests exercise a diff
 [![License](https://img.shields.io/github/license/AaronG18/verifiable-contributions?style=for-the-badge&color=8b949e)](https://github.com/AaronG18/verifiable-contributions/blob/main/LICENSE)
@@ -62,7 +62,7 @@ A GitHub Action born from this portfolio's own problem: CI says tests pass on th
 commit, not whether the PR's tests exercise the change. It replays the
 suite against base and head from a policy read only from the base ref, and emits a
 tamper-evident receipt (`VERIFIED` / `NEEDS_EVIDENCE` / `NEEDS_RERUN` / `UNTRUSTED`).
-`vrc audit` mutation-tests each change point. Seven releases, `v0.1.0`-`v0.5.0`;
+`vrc audit` mutation-tests each change point. Seven releases, `v0.1.0`-`v0.5.0`; the v0.6.0 policy-path hardening is [PR #17](https://github.com/AaronG18/verifiable-contributions/pull/17), open 2026-12-27 (6/6 CI green, awaiting an approving review);
 adopted in my own
 [enterprise-rag-service](https://github.com/AaronG18/enterprise-rag-service).
 
@@ -82,12 +82,13 @@ assets.
 ## Merged work
 
 Merged work across owned and upstream repositories, plus active PRs. Rows are sorted by
-merge time, newest first. Statuses API-checked **2026-12-22**.
+merge time, newest first. Statuses API-checked **2026-12-27**.
 
 ### Owned projects (merged to main)
 
 | Project | PR | Area | State |
 | --- | --- | --- | --- |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#59](https://github.com/AaronG18/langgraph-harness/pull/59) | networkx gate, decline templates, optional-dependency guard | merged 2026-12-27 (`3cccf8a`); v0.25.0 on PyPI |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#58](https://github.com/AaronG18/langgraph-harness/pull/58) | spelled-out "pull request" triage claims | merged 2026-12-22 (`52de0fa`) |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#56](https://github.com/AaronG18/langgraph-harness/pull/56) | ready-branch, patch-offer claims | merged 2026-12-21 (`4bd692f`) |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#54](https://github.com/AaronG18/langgraph-harness/pull/54) | `contribute`/`put together` claims | merged 2026-12-21 (`4092070`) |
