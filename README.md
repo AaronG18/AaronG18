@@ -29,7 +29,7 @@
 </tr>
 </table>
 
-<sub>Snapshot **API-verified 2026-12-22 (02:45 UTC+8)** across all repositories, including PRs to my own projects; only **4** merged PRs are upstream merges (see below). Click any number for the live search.</sub>
+<sub>Snapshot **API-verified 2026-12-27 (11:09 UTC+8)** across all repositories, including PRs to my own projects; only **4** merged PRs are upstream merges (see below). Click any number for the live search.</sub>
 
 ---
 
@@ -124,8 +124,7 @@ merge time, newest first. Statuses API-checked **2026-12-22**.
 | [recharts](https://github.com/recharts/recharts) | [#8208](https://github.com/recharts/recharts/pull/8208) | `rangeStep()` infinite-loop cap | **merged 2026-11-18** (`070b2f790002`) |
 | [recharts](https://github.com/recharts/recharts) | [#8192](https://github.com/recharts/recharts/pull/8192) | `getNiceTickValues()` infinite domains | **merged 2026-11-17** (`548327520b0d`) |
 | [anyio](https://github.com/agronholm/anyio) | [#1471](https://github.com/agronholm/anyio/pull/1471) | lazy importer `dir()` missed submodules | **merged 2026-11-13** (`4d53ea15`) |
-| [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; community review; conflict resolved 2026-11-30, 66/66 green |
-| [apache/jena](https://github.com/apache/jena) | [#4538](https://github.com/apache/jena/pull/4538) | GH-4496: keep DISTINCT/REDUCED right-side join | **open 2026-12-13**; awaiting review |
+| [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; review fix 2026-12-27 (seen seeded only from allowed keys); rebased on main, 179 related tests green |
 | [github-mcp-server](https://github.com/github/github-mcp-server) | [#4090](https://github.com/github/github-mcp-server/pull/4090) | `sub_issue_write` description names remove/reprioritize | **open 2026-12-13**; license check passed |
 
 Two performance ideas landed upstream under maintainer PRs with an `@AaronG18`
