@@ -21,15 +21,15 @@
 
 <table>
 <tr>
-<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/162-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="162 pull requests"/></a><br/><sub>authored</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/163-PULL%20REQUESTS-2f81f7?style=for-the-badge&logo=git" alt="163 pull requests"/></a><br/><sub>authored</sub></td>
 <td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/99-MERGED-3fb950?style=for-the-badge&logo=git-merge" alt="99 merged"/></a><br/><sub>merged</sub></td>
 <td align="center" width="20%"><a href="https://github.com/search?q=is%3Aissue+author%3AAaronG18&type=issues"><img src="https://img.shields.io/badge/172-ISSUES%20OPENED-d29922?style=for-the-badge&logo=github" alt="172 issues opened"/></a><br/><sub>issues opened</sub></td>
-<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/293-COMMITS-8b949e?style=for-the-badge&logo=git" alt="293 commits"/></a><br/><sub>commits</sub></td>
+<td align="center" width="20%"><a href="https://github.com/search?q=author%3AAaronG18&type=commits"><img src="https://img.shields.io/badge/294-COMMITS-8b949e?style=for-the-badge&logo=git" alt="294 commits"/></a><br/><sub>commits</sub></td>
 <td align="center" width="20%"><a href="https://github.com/search?q=is%3Apr+author%3AAaronG18&type=pullrequests"><img src="https://img.shields.io/badge/CODE%20CHANGES-%2B58.3k%20%2F%20--35.0k-a371f7?style=for-the-badge" alt="+58.3k / -35.0k lines changed"/></a><br/><sub>code changes</sub></td>
 </tr>
 </table>
 
-<sub>Snapshot **API-verified 2026-12-30 (13:05 UTC+8)** across all repositories, including PRs to my own projects; only **4** merged PRs are upstream merges (see below). Click any number for the live search.</sub>
+<sub>Snapshot **API-verified 2026-12-30 (14:46 UTC+8)** across all repositories, including PRs to my own projects; only **4** merged PRs are upstream merges (see below). Click any number for the live search.</sub>
 
 ---
 
@@ -53,7 +53,7 @@ document, and `create_agent` has one global prompt. `langgraph-harness` fills th
 `@harnessed(harness)` binds a Markdown HARNESS to one node, exposes it via
 `current_harness()`, validates the node's output against `MUST` / `MUST NOT` rules, and
 `harness_gate()` routes violations to a repair node. LLM-agnostic; verified end-to-end
-with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds stage ledgers, bounded repair gates and an `audit` CLI for compliance and first-pass rates ([pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf)). Tests cover agent failure modes, the 8-GPU flow, SQLite restart, the launcher, a supervisor and an Agent Server E2E; CI runs three integration jobs. PyPI serves 0.26.0 (published 2026-12-30). [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31) adds `coverage --suggest` for prose-only rules. [v0.11.0](https://github.com/AaronG18/langgraph-harness/pull/32) adds a conservative OSS issue-triage API and CLI. [v0.12.0](https://github.com/AaronG18/langgraph-harness/pull/34)-[v0.24.0](https://github.com/AaronG18/langgraph-harness/pull/58) harden claim patterns; [v0.25.0](https://github.com/AaronG18/langgraph-harness/pull/59) adds the networkx gate, `No` answers and an optional-dependency guard; [v0.26.0](https://github.com/AaronG18/langgraph-harness/pull/60) catches conditional PR-scope offers and past-tense assignments; 307 tests pass (2 optional skips), 7/7 CI green.
+with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds stage ledgers, bounded repair gates and an `audit` CLI for compliance and first-pass rates ([pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf)). Tests cover failure modes, 8-GPU flow, SQLite restart and Agent Server E2E; CI runs three integration jobs. PyPI serves 0.26.0 (published 2026-12-30). [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31) adds `coverage --suggest` for prose-only rules. [v0.11.0](https://github.com/AaronG18/langgraph-harness/pull/32) adds a conservative OSS issue-triage API and CLI. [v0.12.0](https://github.com/AaronG18/langgraph-harness/pull/34)-[v0.24.0](https://github.com/AaronG18/langgraph-harness/pull/58) harden claim patterns; [v0.25.0](https://github.com/AaronG18/langgraph-harness/pull/59) adds the networkx gate, `No` answers and an optional-dependency guard; [v0.26.0](https://github.com/AaronG18/langgraph-harness/pull/60) catches conditional PR-scope offers and past-tense assignments; 307 tests pass (2 optional skips), 7/7 CI green.
 
 ### [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) — prove tests exercise a diff
 [![License](https://img.shields.io/github/license/AaronG18/verifiable-contributions?style=for-the-badge&color=8b949e)](https://github.com/AaronG18/verifiable-contributions/blob/main/LICENSE)
@@ -62,7 +62,7 @@ A GitHub Action born from this portfolio's own problem: CI says tests pass on th
 commit, not whether the PR's tests exercise the change. It replays the
 suite against base and head from a policy read only from the base ref, and emits a
 tamper-evident receipt (`VERIFIED` / `NEEDS_EVIDENCE` / `NEEDS_RERUN` / `UNTRUSTED`).
-`vrc audit` mutation-tests each change point. Seven releases, `v0.1.0`-`v0.5.0`; the v0.6.0 policy-path hardening is [PR #17](https://github.com/AaronG18/verifiable-contributions/pull/17), still open 2026-12-30 (6/6 CI green, awaiting an approving review);
+`vrc audit` mutation-tests each change point. Seven releases, `v0.1.0`-`v0.5.0`; the v0.6.0 policy-path hardening is [PR #17](https://github.com/AaronG18/verifiable-contributions/pull/17), open (6/6 CI green, awaiting review);
 adopted in my own
 [enterprise-rag-service](https://github.com/AaronG18/enterprise-rag-service).
 
@@ -126,7 +126,8 @@ merge time, newest first. Statuses API-checked **2026-12-30**.
 | [recharts](https://github.com/recharts/recharts) | [#8208](https://github.com/recharts/recharts/pull/8208) | `rangeStep()` infinite-loop cap | **merged 2026-11-18** (`070b2f790002`) |
 | [recharts](https://github.com/recharts/recharts) | [#8192](https://github.com/recharts/recharts/pull/8192) | `getNiceTickValues()` infinite domains | **merged 2026-11-17** (`548327520b0d`) |
 | [anyio](https://github.com/agronholm/anyio) | [#1471](https://github.com/agronholm/anyio/pull/1471) | lazy importer `dir()` missed submodules | **merged 2026-11-13** (`4d53ea15`) |
-| [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; review fix 2026-12-27 (seen seeded only from allowed keys); rebased on main, 179 related tests green |
+| [apache/jena](https://github.com/apache/jena) | [#4637](https://github.com/apache/jena/pull/4637) | TDB2: expel StoreConnection cache on failed compact | open 2026-12-30 (`c237f309`); 870 tests green |
+| [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; review fix 2026-12-27; rebased on main, 179 related tests green |
 | [github-mcp-server](https://github.com/github/github-mcp-server) | [#4090](https://github.com/github/github-mcp-server/pull/4090) | `sub_issue_write` description names remove/reprioritize | **open 2026-12-13**; license check passed |
 
 Two performance ideas landed upstream under maintainer PRs with an `@AaronG18`
