@@ -53,7 +53,7 @@ document, and `create_agent` has one global prompt. `langgraph-harness` fills th
 `@harnessed(harness)` binds a Markdown HARNESS to one node, exposes it via
 `current_harness()`, validates the node's output against `MUST` / `MUST NOT` rules, and
 `harness_gate()` routes violations to a repair node. LLM-agnostic; verified end-to-end
-with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds stage ledgers, bounded repair gates and an `audit` CLI for compliance and first-pass rates ([pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf)). Tests cover failure modes, 8-GPU flow, SQLite restart and Agent Server E2E; CI runs three integration jobs. [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31)-[v0.24.0](https://github.com/AaronG18/langgraph-harness/pull/58) add `coverage --suggest`, a conservative OSS issue-triage API/CLI and hardened claim patterns; [v0.25.0](https://github.com/AaronG18/langgraph-harness/pull/59)-[v0.27.0](https://github.com/AaronG18/langgraph-harness/pull/61) add the networkx/MCP gates, `No` answers, conditional PR-scope offers and past-tense assignment detection. PyPI serves 0.27.0; 316 tests pass (1 skip), 7/7 CI green.
+with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds stage ledgers, repair gates and `audit` CLI ([pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf)). Tests cover failure modes, 8-GPU flow, SQLite restart, Agent Server E2E; CI runs 3 integration jobs. [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31)-[v0.24.0](https://github.com/AaronG18/langgraph-harness/pull/58) add `coverage --suggest`, OSS issue-triage API/CLI and claim patterns; [v0.25.0](https://github.com/AaronG18/langgraph-harness/pull/59)-[v0.27.0](https://github.com/AaronG18/langgraph-harness/pull/61) add networkx/MCP gates, `No` answers, PR-scope offers and past-tense assignment detection. PyPI serves 0.27.0; 316 tests pass (1 skip), 7/7 CI green.
 
 ### [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) — prove tests exercise a diff
 [![License](https://img.shields.io/github/license/AaronG18/verifiable-contributions?style=for-the-badge&color=8b949e)](https://github.com/AaronG18/verifiable-contributions/blob/main/LICENSE)
@@ -89,30 +89,30 @@ merge time, newest first. Statuses API-checked **2026-12-30**.
 | Project | PR | Area | State |
 | --- | --- | --- | --- |
 | [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#61](https://github.com/AaronG18/langgraph-harness/pull/61) | gate issues-only MCP repos + fastmcp in triage | merged 12-30 (`5fcb54e`); v0.27.0 |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#60](https://github.com/AaronG18/langgraph-harness/pull/60) | conditional PR-scope offers, past-tense assignment | merged 2026-12-30 (`272162e`); v0.26.0 on PyPI |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#59](https://github.com/AaronG18/langgraph-harness/pull/59) | networkx gate, decline templates, optional-dependency guard | merged 2026-12-27 (`3cccf8a`); v0.25.0 on PyPI |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#58](https://github.com/AaronG18/langgraph-harness/pull/58) | spelled-out "pull request" triage claims | merged 2026-12-22 (`52de0fa`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#56](https://github.com/AaronG18/langgraph-harness/pull/56) | ready-branch, patch-offer claims | merged 2026-12-21 (`4bd692f`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#54](https://github.com/AaronG18/langgraph-harness/pull/54) | `contribute`/`put together` claims | merged 2026-12-21 (`4092070`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#52](https://github.com/AaronG18/langgraph-harness/pull/52) | require `help` to name the change | merged 2026-12-21 (`40b36cf`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#50](https://github.com/AaronG18/langgraph-harness/pull/50) | require Branch:/fix/ refs to name a branch | merged 2026-12-21 (`d48b9ed`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#48](https://github.com/AaronG18/langgraph-harness/pull/48) | ignore sha/default-branch tree links | merged 2026-12-21 (`2c5d8ac`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#46](https://github.com/AaronG18/langgraph-harness/pull/46) | match typographic apostrophes | merged 2026-12-21 (`9929ccb`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#44](https://github.com/AaronG18/langgraph-harness/pull/44) | require an offer subject for PR mentions | merged 2026-12-21 (`50b2273`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#42](https://github.com/AaronG18/langgraph-harness/pull/42) | detect PRs announced by number | merged 2026-12-21 (`f4a9120`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#40](https://github.com/AaronG18/langgraph-harness/pull/40) | mark smolagents as assignment-gated | merged 2026-12-21 (`75fc097`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#38](https://github.com/AaronG18/langgraph-harness/pull/38) | dative "assign me" claim detection | merged 2026-12-21 (`c181095`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#36](https://github.com/AaronG18/langgraph-harness/pull/36) | block referencing PRs + posted-PR claims | merged 2026-12-21 (`356b9f7`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#34](https://github.com/AaronG18/langgraph-harness/pull/34) | broaden triage claim detection + negation fix | merged 2026-12-21 (`146c04e`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#32](https://github.com/AaronG18/langgraph-harness/pull/32) | OSS issue triage API and CLI | merged 2026-12-21 (`986c7c7`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#31](https://github.com/AaronG18/langgraph-harness/pull/31) | `coverage --suggest` annotations | merged 2026-12-20 (`037eb94`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#24](https://github.com/AaronG18/langgraph-harness/pull/24) | LangGraph Agent Server E2E | merged 2026-12-09 (`183572e`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#22](https://github.com/AaronG18/langgraph-harness/pull/22) | SQLite restart, launcher, supervisor CI | merged 2026-12-08 (`fffd41d`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#20](https://github.com/AaronG18/langgraph-harness/pull/20) | training-flow CI gate | merged 2026-12-08 (`5fccd21`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#18](https://github.com/AaronG18/langgraph-harness/pull/18) | 8-GPU training queue example | merged 2026-12-08 (`99b1078`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#16](https://github.com/AaronG18/langgraph-harness/pull/16) | idle task, memory and drift tests | merged 2026-12-08 (`520998c`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#14](https://github.com/AaronG18/langgraph-harness/pull/14) | stage ledger, repair gates, audit CLI | merged 2026-12-08 (`6c4de7a`) |
-| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#12](https://github.com/AaronG18/langgraph-harness/pull/12) | SKILL/RULE coverage report | merged 2026-12-08 (`89e1539`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#60](https://github.com/AaronG18/langgraph-harness/pull/60) | conditional PR-scope offers, past-tense assignment | merged 12-30 (`272162e`); v0.26.0 on PyPI |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#59](https://github.com/AaronG18/langgraph-harness/pull/59) | networkx gate, decline templates, optional-dependency guard | merged 12-27 (`3cccf8a`); v0.25.0 on PyPI |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#58](https://github.com/AaronG18/langgraph-harness/pull/58) | spelled-out "pull request" triage claims | merged 12-22 (`52de0fa`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#56](https://github.com/AaronG18/langgraph-harness/pull/56) | ready-branch, patch-offer claims | merged 12-21 (`4bd692f`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#54](https://github.com/AaronG18/langgraph-harness/pull/54) | `contribute`/`put together` claims | merged 12-21 (`4092070`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#52](https://github.com/AaronG18/langgraph-harness/pull/52) | require `help` to name the change | merged 12-21 (`40b36cf`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#50](https://github.com/AaronG18/langgraph-harness/pull/50) | require Branch:/fix/ refs to name a branch | merged 12-21 (`d48b9ed`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#48](https://github.com/AaronG18/langgraph-harness/pull/48) | ignore sha/default-branch tree links | merged 12-21 (`2c5d8ac`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#46](https://github.com/AaronG18/langgraph-harness/pull/46) | match typographic apostrophes | merged 12-21 (`9929ccb`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#44](https://github.com/AaronG18/langgraph-harness/pull/44) | require an offer subject for PR mentions | merged 12-21 (`50b2273`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#42](https://github.com/AaronG18/langgraph-harness/pull/42) | detect PRs announced by number | merged 12-21 (`f4a9120`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#40](https://github.com/AaronG18/langgraph-harness/pull/40) | mark smolagents as assignment-gated | merged 12-21 (`75fc097`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#38](https://github.com/AaronG18/langgraph-harness/pull/38) | dative "assign me" claim detection | merged 12-21 (`c181095`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#36](https://github.com/AaronG18/langgraph-harness/pull/36) | block referencing PRs + posted-PR claims | merged 12-21 (`356b9f7`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#34](https://github.com/AaronG18/langgraph-harness/pull/34) | broaden triage claim detection + negation fix | merged 12-21 (`146c04e`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#32](https://github.com/AaronG18/langgraph-harness/pull/32) | OSS issue triage API and CLI | merged 12-21 (`986c7c7`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#31](https://github.com/AaronG18/langgraph-harness/pull/31) | `coverage --suggest` annotations | merged 12-20 (`037eb94`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#24](https://github.com/AaronG18/langgraph-harness/pull/24) | LangGraph Agent Server E2E | merged 12-09 (`183572e`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#22](https://github.com/AaronG18/langgraph-harness/pull/22) | SQLite restart, launcher, supervisor CI | merged 12-08 (`fffd41d`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#20](https://github.com/AaronG18/langgraph-harness/pull/20) | training-flow CI gate | merged 12-08 (`5fccd21`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#18](https://github.com/AaronG18/langgraph-harness/pull/18) | 8-GPU training queue example | merged 12-08 (`99b1078`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#16](https://github.com/AaronG18/langgraph-harness/pull/16) | idle task, memory and drift tests | merged 12-08 (`520998c`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#14](https://github.com/AaronG18/langgraph-harness/pull/14) | stage ledger, repair gates, audit CLI | merged 12-08 (`6c4de7a`) |
+| [langgraph-harness](https://github.com/AaronG18/langgraph-harness) | [#12](https://github.com/AaronG18/langgraph-harness/pull/12) | SKILL/RULE coverage report | merged 12-08 (`89e1539`) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#15](https://github.com/AaronG18/verifiable-contributions/pull/15) | per-change-point sensitivity audit | merged 2026-11-13 (v0.5.0) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#14](https://github.com/AaronG18/verifiable-contributions/pull/14) | monorepo support, policy preflight | merged 2026-11-12 (v0.4.0) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#12](https://github.com/AaronG18/verifiable-contributions/pull/12) | secret/env failure classification | merged 2026-11-12 (v0.3.1) |
@@ -123,12 +123,13 @@ merge time, newest first. Statuses API-checked **2026-12-30**.
 
 | Upstream | PR | Area | State |
 | --- | --- | --- | --- |
-| [LightRAG](https://github.com/HKUDS/LightRAG) | [#5182](https://github.com/HKUDS/LightRAG/pull/5182) | Faiss: reject non-positive `top_k` instead of `AssertionError` | **merged 2026-12-13** (`1233942`); 6/6 CI green; cases moved to `test_faiss_deferred_delete.py` |
+| [neo4j](https://github.com/neo4j/neo4j) | [#14141](https://github.com/neo4j/neo4j/pull/14141) | transitiveEqualities under IS NULL / NOT | **open 2026-12-31**; tests 38/38 |
+| [LightRAG](https://github.com/HKUDS/LightRAG) | [#5182](https://github.com/HKUDS/LightRAG/pull/5182) | Faiss: reject non-positive `top_k` instead of `AssertionError` | **merged 12-13** (`1233942`); 6/6 CI green; cases moved to `test_faiss_deferred_delete.py` |
 | [recharts](https://github.com/recharts/recharts) | [#8208](https://github.com/recharts/recharts/pull/8208) | `rangeStep()` infinite-loop cap | **merged 2026-11-18** (`070b2f790002`) |
 | [recharts](https://github.com/recharts/recharts) | [#8192](https://github.com/recharts/recharts/pull/8192) | `getNiceTickValues()` infinite domains | **merged 2026-11-17** (`548327520b0d`) |
 | [anyio](https://github.com/agronholm/anyio) | [#1471](https://github.com/agronholm/anyio/pull/1471) | lazy importer `dir()` missed submodules | **merged 2026-11-13** (`4d53ea15`) |
 | [apache/jena](https://github.com/apache/jena) | [#4637](https://github.com/apache/jena/pull/4637) | TDB2: expel StoreConnection cache on failed compact | open 2026-12-30 (`c237f309`); 870 tests green |
-| [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; review fix 2026-12-27; rebased on main, 179 related tests green |
+| [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; review fix 12-27; rebased, 179 tests green |
 | [github-mcp-server](https://github.com/github/github-mcp-server) | [#4090](https://github.com/github/github-mcp-server/pull/4090) | `sub_issue_write` description names remove/reprioritize | **open 2026-12-13**; rebased 12-30, license ok |
 
 Two performance ideas landed upstream under maintainer PRs with an `@AaronG18`
