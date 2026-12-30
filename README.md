@@ -128,7 +128,7 @@ merge time, newest first. Statuses API-checked **2026-12-30**.
 | [anyio](https://github.com/agronholm/anyio) | [#1471](https://github.com/agronholm/anyio/pull/1471) | lazy importer `dir()` missed submodules | **merged 2026-11-13** (`4d53ea15`) |
 | [apache/jena](https://github.com/apache/jena) | [#4637](https://github.com/apache/jena/pull/4637) | TDB2: expel StoreConnection cache on failed compact | open 2026-12-30 (`c237f309`); 870 tests green |
 | [langgraph](https://github.com/langchain-ai/langgraph) | [#8868](https://github.com/langchain-ai/langgraph/pull/8868) | `stream_mode="messages"` state-key filter | open; review fix 2026-12-27; rebased on main, 179 related tests green |
-| [github-mcp-server](https://github.com/github/github-mcp-server) | [#4090](https://github.com/github/github-mcp-server/pull/4090) | `sub_issue_write` description names remove/reprioritize | **open 2026-12-13**; license check passed |
+| [github-mcp-server](https://github.com/github/github-mcp-server) | [#4090](https://github.com/github/github-mcp-server/pull/4090) | `sub_issue_write` description names remove/reprioritize | **open 2026-12-13**; rebased 12-30, license ok |
 
 Two performance ideas landed upstream under maintainer PRs with an `@AaronG18`
 credit: [langgraph #9629](https://github.com/langchain-ai/langgraph/pull/9629) and
