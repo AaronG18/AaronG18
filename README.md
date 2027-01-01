@@ -53,7 +53,7 @@ document, and `create_agent` has one global prompt. `langgraph-harness` fills th
 `@harnessed(harness)` binds a Markdown HARNESS to one node, exposes it via
 `current_harness()`, validates the node's output against `MUST` / `MUST NOT` rules, and
 `harness_gate()` routes violations to a repair node. LLM-agnostic; verified end-to-end
-with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds stage ledgers, repair gates and `audit` CLI ([pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf)). Tests cover failure modes, 8-GPU flow, SQLite restart, Agent Server E2E; CI runs 3 integration jobs. [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31)-[v0.24.0](https://github.com/AaronG18/langgraph-harness/pull/58) add `coverage --suggest`, OSS issue-triage API/CLI and claim patterns; [v0.25.0](https://github.com/AaronG18/langgraph-harness/pull/59)-[v0.27.0](https://github.com/AaronG18/langgraph-harness/pull/61) add networkx/MCP gates, `No` answers, PR-scope offers and past-tense assignment detection. PyPI serves 0.27.0; 316 tests pass (1 skip), 7/7 CI green.
+with a local Ollama model. The [v0.9.0 release](https://github.com/AaronG18/langgraph-harness/releases/tag/v0.9.0) adds stage ledgers, repair gates and `audit` CLI ([pitch](https://gist.github.com/AaronG18/b20f220d7f6332ce7ca11d85d97362cf)). Tests cover failure modes, 8-GPU flow, SQLite restart, Agent Server E2E; 3 CI jobs. [v0.10.0](https://github.com/AaronG18/langgraph-harness/pull/31)-[v0.24.0](https://github.com/AaronG18/langgraph-harness/pull/58) add `coverage --suggest`, triage API/CLI and claim patterns; [v0.25.0](https://github.com/AaronG18/langgraph-harness/pull/59)-[v0.27.0](https://github.com/AaronG18/langgraph-harness/pull/61) add networkx/MCP gates, `No` answers, PR-scope offers and past-tense assignment detection. PyPI serves 0.27.0; 316 tests pass (1 skip), 7/7 CI green.
 
 ### [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) — prove tests exercise a diff
 [![License](https://img.shields.io/github/license/AaronG18/verifiable-contributions?style=for-the-badge&color=8b949e)](https://github.com/AaronG18/verifiable-contributions/blob/main/LICENSE)
@@ -117,14 +117,15 @@ merge time, newest first. Statuses API-checked **2026-12-30**.
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#14](https://github.com/AaronG18/verifiable-contributions/pull/14) | monorepo support, policy preflight | merged 2026-11-12 (v0.4.0) |
 | [verifiable-contributions](https://github.com/AaronG18/verifiable-contributions) | [#12](https://github.com/AaronG18/verifiable-contributions/pull/12) | secret/env failure classification | merged 2026-11-12 (v0.3.1) |
 
-<sub>SHAs are `main` commits after the 2026-12-09 history rewrite; PR pages show original squash SHAs for #12-#29.</sub>
+<sub>SHAs are `main` commits after the 2026-12-09 rewrite; PR pages show original squash SHAs.</sub>
 
 ### Upstream contributions
 
 | Upstream | PR | Area | State |
 | --- | --- | --- | --- |
 | [neo4j](https://github.com/neo4j/neo4j) | [#14141](https://github.com/neo4j/neo4j/pull/14141) | transitiveEqualities under IS NULL / NOT | **open 2026-12-31**; tests 38/38 |
-| [LightRAG](https://github.com/HKUDS/LightRAG) | [#5182](https://github.com/HKUDS/LightRAG/pull/5182) | Faiss: reject non-positive `top_k` instead of `AssertionError` | **merged 12-13** (`1233942`); 6/6 CI green; cases moved to `test_faiss_deferred_delete.py` |
+| [neo4j](https://github.com/neo4j/neo4j) | [#14156](https://github.com/neo4j/neo4j/pull/14156) | MERGE invalidates provided order | **open 2026-12-31** |
+| [LightRAG](https://github.com/HKUDS/LightRAG) | [#5182](https://github.com/HKUDS/LightRAG/pull/5182) | Faiss: reject non-positive `top_k` instead of `AssertionError` | **merged 12-13** (`1233942`); 6/6 CI green |
 | [recharts](https://github.com/recharts/recharts) | [#8208](https://github.com/recharts/recharts/pull/8208) | `rangeStep()` infinite-loop cap | **merged 2026-11-18** (`070b2f790002`) |
 | [recharts](https://github.com/recharts/recharts) | [#8192](https://github.com/recharts/recharts/pull/8192) | `getNiceTickValues()` infinite domains | **merged 2026-11-17** (`548327520b0d`) |
 | [anyio](https://github.com/agronholm/anyio) | [#1471](https://github.com/agronholm/anyio/pull/1471) | lazy importer `dir()` missed submodules | **merged 2026-11-13** (`4d53ea15`) |
